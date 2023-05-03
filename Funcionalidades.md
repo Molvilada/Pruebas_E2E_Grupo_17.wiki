@@ -1,4 +1,7 @@
+## Descripción funcionalidades bajo pruebas
+
 | Nombre | Descripción |
+| -- | -- |
 | Publicar un post nuevo | |
 | Publicar un post borrador | |
 | Publicar un post programado | |
