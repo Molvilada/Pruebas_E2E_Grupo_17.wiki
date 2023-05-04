@@ -15,8 +15,8 @@
 | P13 | Eliminar tag | Julian | Funcional | Positivo | Eliminar Tag de la herramienta y validar que este ya no este disponible. | 1. El usuario debe estar logueado. <br/> 2. El usuario debe contar con un rol que le permita crear páginas nuevas. <br/> 3. El usuario debe estar posicionado en Tags <br/> 4. Existe un Tag para poder ser Eliminado |
 | P14 | Cambiar contraseña de un usuario | Julian | Funcional | Positivo | Editar Usuario para cambiar la contraseña del usuario. | 1. El usuario debe estar logueado. <br/> 2. El usuario debe contar con un rol que le permita crear páginas nuevas. <br/> 3. El usuario debe estar posicionado en Usuarios <br/> 4. El usuario debe ser de tipo administrador |
 | P15 | Suspender usuario | Julian | Funcional | Positivo | Editar Usuario para dejar usuario con estado suspendido. | 1. El usuario debe estar logueado. <br/> 2. El usuario debe contar con un rol que le permita crear páginas nuevas. <br/> 3. El usuario debe estar posicionado en Usuarios <br/> 4. El usuario debe ser de tipo administrador |
-| P16 | Activar usuario suspendido | Camilo| | | | |
-| P17 | Cambiar rol de un usuario | Camilo| | | | |
-| P18 | Agregar link de navegación | Camilo| | | | |
-| P19 | Editar link de navegación | Camilo | | | | |
-| P20 | Eliminar link de navegación | Camilo | | | | |
+| P16 | Activar usuario suspendido | Camilo| Funcional | Positivo | Editar usuario para quitar suspensión. | 1. El usuario debe estar logueado. <br/> 2. El usuario debe tener rol de administrador. <br/> 3. El usuario debe estar posicionado en la pestaña de *Staff*. |
+| P17 | Cambiar rol de un usuario | Camilo| Funcional | Positivo | Cambiar rol de usuario de *Author* a *Contributor*. | 1. El usuario debe estar logueado. <br/> 2. El usuario debe tener rol de administrador. <br/> 3. El usuario debe estar posicionado en la pestaña de *Staff*. |
+| P18 | Agregar link de navegación | Camilo| Funcional | Positivo | Agregar un nuevo link con el *Label* *AnotherHome*. |  1. El usuario debe estar logueado. <br/> 2. El usuario debe tener rol de administrador. <br/> 3. El usuario debe estar posicionado en la pestaña de *Design*. |
+| P19 | Editar link de navegación | Camilo | Funcional | Positivo | Editar el link con el *Label* *Author* | 1. El usuario debe estar logueado. <br/> 2. El usuario debe tener rol de administrador. <br/> 3. El usuario debe estar posicionado en la pestaña de *Design*. |
+| P20 | Eliminar link de navegación | Camilo | Funcional | Positivo | Eliminar el link con el *Label* *Help* | 1. El usuario debe estar logueado. <br/> 2. El usuario debe tener rol de administrador. <br/> 3. El usuario debe estar posicionado en la pestaña de *Design*. |
