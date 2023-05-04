@@ -10,11 +10,11 @@
 | P08 | Publicar una página programada | Laura | | | |
 | P09 | Editar una página | Laura | | | |
 | P10 | Eliminar una página | Laura | | | |
-| P11 | Crear un tag | Julian | Funcional | | |
-| P12 | Editar un tag | Julian | Funcional | | |
-| P13 | Eliminar tag | Julian | Funcional | | |
-| P14 | Cambiar contraseña de un usuario | Julian | Funcional | | |
-| P15 | Suspender usuario | Julian | Funcional | | |
+| P11 | Crear un tag | Julian | Funcional | Positivo | |
+| P12 | Editar un tag | Julian | Funcional | Positivo | |
+| P13 | Eliminar tag | Julian | Funcional | Positivo | |
+| P14 | Cambiar contraseña de un usuario | Julian | Funcional | Positivo | |
+| P15 | Suspender usuario | Julian | Funcional | Positivo | |
 | P16 | Activar usuario suspendido | Camilo| | | |
 | P17 | Cambiar rol de un usuario | Camilo| | | |
 | P18 | Agregar link de navegación | Camilo| | | |
