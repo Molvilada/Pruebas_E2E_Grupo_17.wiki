@@ -5,7 +5,7 @@
 | P03 | Publicar un post programado | Santiago | | | | |
 | P04 | Editar un post | Santiago | | | | |
 | P05 | Eliminar post | Santiago | | | | |
-| P06 | Publicar una pagina nueva | Laura | | | | |
+| P06 | Publicar una pagina nueva | Laura | Funcional | Positivo | Publicación de una página nueva y validación de disponibilidad en la aplicación | 1. El usuario debe estar logueado. <br/> 2. El usuario debe contar con un rol que le permita crear páginas nuevas. <br/> 3. El usuario debe estar posicionado en la pestaña "Pages". |
 | P07 | Publicar una pagina borrador | Laura | | | | |
 | P08 | Publicar una página programada | Laura | | | | |
 | P09 | Editar una página | Laura | | | | |
