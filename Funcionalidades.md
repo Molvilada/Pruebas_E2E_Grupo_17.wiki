@@ -2,11 +2,11 @@
 
 | Nombre | Descripción |
 | -- | -- |
-| Publicar un post nuevo | |
-| Publicar un post borrador | |
-| Publicar un post programado | |
-| Editar un post | |
-| Eliminar post | |
+| Publicar un post nuevo | El usuario debe tener la capacidad de crear un nuevo post y publicarlo, para que sea visible en el sitio web. |
+| Publicar un post borrador | El usuario debe tener la opción de publicar un post en estado "Borrador" y hacerla visible en el sitio web. |
+| Publicar un post programado | El usuario debe tener la opción de programar para una fecha en el futuro una publicación de un post y hacerla visible en el sitio web. |
+| Editar un post | El usuario debe tener la capacidad de editar el contenido de un post existente, y estos cambios deben ser visibles en el sitio web.|
+| Eliminar post | El usuario debe tener la capacidad de eliminar un post existente, para que sea ya no sea visible en el sitio web. |
 | Publicar una pagina nueva | El usuario debe tener la capacidad de crear una nueva página y publicarla, para que sea visible en el sitio web. |
 | Publicar una pagina borrador | El usuario debe tener la opción de publicar una página en estado "Borrador" y hacerla visible en el sitio web. |
 | Editar una página | El usuario debe tener la capacidad de editar el contenido de una página existente, y estos cambios deben ser visibles en el sitio web. |
